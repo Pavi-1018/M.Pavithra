@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Pavithra | Portfolio</title>
+  <style>
+    /* Background Animation */
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      color: white;
+      background: linear-gradient(270deg, #6a11cb, #2575fc, #ff6ec4, #ff9a9e);
+      background-size: 800% 800%;
+      animation: gradientShift 15s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    header {
+      text-align: center;
+      padding: 40px;
+    }
+    header h1 {
+      font-size: 2.5rem;
+      margin: 0;
+    }
+    header p {
+      font-size: 1.2rem;
+      margin: 5px 0 0;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      background: rgba(255, 255, 255, 0.15);
+      padding: 15px;
+      border-radius: 30px;
+      margin: 20px auto;
+      width: fit-content;
+      backdrop-filter: blur(5px);
+    }
+    nav a {
+      text-decoration: none;
+      color: white;
+      margin: 0 15px;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    nav a:hover {
+      color: yellow;
+    }
+    section {
+      padding: 40px 20px;
+      max-width: 900px;
+      margin: auto;
+    }
+    h2 {
+      border-bottom: 2px solid yellow;
+      display: inline-block;
+      margin-bottom: 20px;
+    }
+    .card {
+      background: rgba(255, 255, 255, 0.15);
+      padding: 20px;
+      border-radius: 15px;
+      margin-bottom: 20px;
+      transition: transform 0.3s;
+      backdrop-filter: blur(8px);
+    }
+    .card:hover {
+      transform: scale(1.05);
+      background: rgba(255, 255, 255, 0.25);
+    }
+    ul {
+      padding-left: 20px;
+    }
+    footer {
+      text-align: center;
+      padding: 20px;
+      background: rgba(0, 0, 0, 0.3);
+      margin-top: 40px;
+    }
+    /* Animation */
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 1s ease, transform 1s ease;
+    }
+    .fade-in.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    /* Hobbies Grid */
+    .hobbies-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+      gap: 15px;
+      text-align: center;
+    }
+    .hobby {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 15px;
+      border-radius: 12px;
+      transition: 0.3s;
+    }
+    .hobby:hover {
+      background: rgba(255, 255, 255, 0.4);
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>M. Pavithra</h1>
+    <p>BCA Department, Arcot Sri Mahaalakshmi Women's College, Villapakkam</p>
+  </header>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#education">Education</a>
+    <a href="#experience">Experience</a>
+    <a href="#hobbies">Hobbies</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <section id="about" class="fade-in">
+    <h2>🙋 About Me</h2>
+    <div class="card">
+      <p>
+        Hello! I am <strong>M. Pavithra</strong>, a BCA student at Arcot Sri Mahaalakshmi Women's College, Villapakkam. 
+        I am passionate about technology, web development, and creative designing. 
+        My goal is to build a strong career in IT, improve my coding skills, and keep learning new technologies. 
+        Along with academics, I enjoy exploring my creativity through drawing, writing, and dancing.
+      </p>
+    </div>
+  </section>
+
+  <section id="skills" class="fade-in">
+    <h2>💡 Skills</h2>
+    <div class="card">
+      <ul>
+        <li>HTML, CSS, JavaScript</li>
+        <li>Python Basics</li>
+        <li>Frontend Development</li>
+        <li>Creative Designing</li>
+        <li>Problem Solving</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="education" class="fade-in">
+    <h2>🎓 Education</h2>
+    <div class="card">
+      <p><strong>BCA (Bachelor of Computer Applications)</strong></p>
+      <p>Arcot Sri Mahaalakshmi Women's College, Villapakkam</p>
+    </div>
+  </section>
+
+  <section id="experience" class="fade-in">
+    <h2>💼 Experience</h2>
+    <div class="card">
+      <p><strong>Mini Projects & Portfolio</strong></p>
+      <ul>
+        <li>Created interactive portfolio using HTML, CSS, JS</li>
+        <li>Designed small web projects as part of coursework</li>
+        <li>Hands-on practice with coding challenges</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="hobbies" class="fade-in">
+    <h2>🎨 Hobbies</h2>
+    <div class="hobbies-grid">
+      <div class="hobby">✏️ Drawing</div>
+      <div class="hobby">💃 Dancing</div>
+      <div class="hobby">🎤 Singing</div>
+      <div class="hobby">✈️ Travelling</div>
+      <div class="hobby">📖 Reading</div>
+      <div class="hobby">📝 Writing</div>
+      <div class="hobby">🎮 Playing</div>
+      <div class="hobby">🌱 Learning</div>
+    </div>
+  </section>
+
+  <section id="contact" class="fade-in">
+    <h2>📞 Contact</h2>
+    <div class="card">
+      <p><strong>Location:</strong> Ranipet, Tamil Nadu, India</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2025 Pavithra | All Rights Reserved</p>
+  </footer>
+
+  <script>
+    // Fade-in animation on scroll
+    const faders = document.querySelectorAll('.fade-in');
+    window.addEventListener('scroll', () => {
+      faders.forEach(fader => {
+        const rect = fader.getBoundingClientRect();
+        if (rect.top < window.innerHeight - 100) {
+          fader.classList.add('show');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
